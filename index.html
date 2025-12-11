@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="application" aria-label="To-Do List App">
+    <header class="hdr">
+      <div class="title">
+        <span class="emoji" aria-hidden="true">📝</span>
+        <div>To-Do List</div>
+      </div>
+      <div class="subtitle">Simple & neat</div>
+    </header>
+    <div class="form-row">
+      <div class="inputs">
+        <input id="taskTitle" type="text" placeholder="Add your task" aria-label="Task title" />
+        <textarea id="taskDesc" placeholder="Write a short description" aria-label="Task description"></textarea>
+      </div>
+      <button id="addBtn" class="add-btn" aria-label="Add task">ADD</button>
+    </div>
+    <div id="list" class="list" aria-live="polite"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
